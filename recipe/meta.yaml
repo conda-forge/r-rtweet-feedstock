@@ -3,7 +3,7 @@
 
 package:
   name: r-rtweet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 82c4fd4ad02782396ba794431ca7cd567475d3cb1b19a2f733e0bd5a545081f0
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
